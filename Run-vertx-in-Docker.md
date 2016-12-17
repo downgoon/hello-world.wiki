@@ -142,7 +142,7 @@ Docker的出现，有一个非常厉害的地方，就是把这些都标准化�
 - [vertx 官方 docker-example](https://github.com/vert-x3/vertx-examples/tree/master/docker-examples)
 
 
-# 附录：Vertx 规范
+# 附录-1：Vertx 规范
 
 本文的实例只有一个代码文件，如下：
 
@@ -164,3 +164,30 @@ public class HelloVerticle extends AbstractVerticle {
 
 它继承了``AbstractVerticle``，运行的时候不是用``java -jar XXX.jar``，而是``vertx run XXX.jar``。
 我们可以把``Verticle``与``vertx``的关系类比成``Servlet``与``Tomcat/Jetty/Resin``的关系。只不过``Servlet``是J2EE的规范，而``Verticle``是``Vertx``的规范。正如``Vertx``官方说的，``Vertx``是一个“工具集”，它自成一个体系，完全独立于J2EE。
+
+
+# 附录-2：让vertx在容器云商上运行
+
+如何把刚才的代码，运行在网易蜂巢（一个Docker云提供商，地址 [c.163.com](http://c.163.com)）呢？ 
+网易云提供什么呢？Docker云。它能把Image运行成Container，但运行这个之前，它得解决Image问题。那么网易云提供什么机制，让用户构建用户自己的Image呢？有3种方式：
+
+- **在线拉代码**： 用户提供一个github源代码地址，同时项目中含有Dockerfile文件。网易云能把github的代码拉取下来，并且运行其中的Dockerfile脚本文件，构建出镜像。但这种方式可能有两个问题：
+ * 没有Dockerfile:  如果源代码中没有Dockerfile，那么构建时候，网易云支持用户上传Dockerfile。
+ * 无效Dockerfile： 代码中虽然有Dockerfile，但是不适合网易云。比如本文的vertx，虽然有Dockerfile，但是它要求先用mvn编译出target/XXX.jar，Dockerfile只是把编译好的XXX.jar拷贝到镜像中。为此网易云提供“拉代码，mvn编译”，但是实现方式依赖于在Dockerfile中描述mvn编译。[网易云官方帮助-构建时编译代码](http://support.c.163.com/md.html#!容器服务/镜像仓库/使用技巧/如何在构建镜像时编译代码.md)
+
+- **上传本地镜像**：用户可以在本地自己制作镜像，然后上传到网易云。[网易云官方帮助-上传本地镜像](http://support.c.163.com/md.html#!容器服务/镜像仓库/使用指南/推送本地镜像.md)
+- **从容器导出**：  用户可以先选择一个已经存在的镜像，比如centos镜像，把它运行起来，然后自己手动安装一些东西，比如直接部署一个vertx，然后把它“保存为镜像”。
+
+**构建时编译代码**
+
+在Dockerfile中描述：
+
+```
+FROM  hub.c.163.com/public/tomcat:7.0.28
+MAINTAINER netease    
+RUN apt-get update && apt-get install -y maven openjdk-7-jdk    
+COPY . ~/java
+WORKDIR ~/java    
+RUN mvn package && cp -rf ~/java/target/robot-dt2/* /var/lib/tomcat7/webapps/ROOT/
+ENTRYPOINT /etc/init.d/tomcat7 start
+```
