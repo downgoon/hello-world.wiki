@@ -192,7 +192,7 @@ RUN mvn package && cp -rf ~/java/target/robot-dt2/* /var/lib/tomcat7/webapps/ROO
 ENTRYPOINT /etc/init.d/tomcat7 start
 ```
 
-把vertx的实例Dockerfile修改成“增加安装maven”，发现失败了基础镜像无法运行 RUN apt-get update && apt-get install -y maven。
+把vertx的实例Dockerfile修改成“增加安装maven”，发现失败了基础镜像无法运行 ``RUN apt-get update && apt-get install -y maven``。
 
 ```
 ###
