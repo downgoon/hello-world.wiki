@@ -140,3 +140,27 @@ Docker的出现，有一个非常厉害的地方，就是把这些都标准化�
 ## 参考资料
 
 - [vertx 官方 docker-example](https://github.com/vert-x3/vertx-examples/tree/master/docker-examples)
+
+
+# 附录：Vertx 规范
+
+本文的实例只有一个代码文件，如下：
+
+```
+package io.vertx.sample.hello;
+
+import io.vertx.core.AbstractVerticle;
+
+public class HelloVerticle extends AbstractVerticle {
+
+  @Override
+  public void start() throws Exception {
+    vertx.createHttpServer().requestHandler(request -> {
+      request.response().end("Hello Java world !");
+    }).listen(8080);
+  }
+}
+```
+
+它继承了``AbstractVerticle``，运行的时候不是用``java -jar XXX.jar``，而是``vertx run XXX.jar``。
+我们可以把``Verticle``与``vertx``的关系类比成``Servlet``与``Tomcat/Jetty/Resin``的关系。只不过``Servlet``是J2EE的规范，而``Verticle``是``Vertx``的规范。正如``Vertx``官方说的，``Vertx``是一个“工具集”，它自成一个体系，完全独立于J2EE。
