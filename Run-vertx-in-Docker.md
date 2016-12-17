@@ -191,3 +191,39 @@ WORKDIR ~/java
 RUN mvn package && cp -rf ~/java/target/robot-dt2/* /var/lib/tomcat7/webapps/ROOT/
 ENTRYPOINT /etc/init.d/tomcat7 start
 ```
+
+把vertx的实例Dockerfile修改成“增加安装maven”，发现失败了基础镜像无法运行 RUN apt-get update && apt-get install -y maven。
+
+```
+###
+# vert.x docker example using a Java verticle
+# To build:
+#  docker build -t downgoon/vertx-hello .
+# To run:
+#   docker run -t -i -p 8080:8080 downgoon/vertx-hello
+###
+
+# Extend vert.x image
+FROM vertx/vertx3
+
+ENV VERTICLE_NAME io.vertx.sample.hello.HelloVerticle
+ENV VERTICLE_FILE target/hello-verticle-3.3.3.jar
+
+# Set the location of the verticles
+ENV VERTICLE_HOME /usr/verticles
+
+EXPOSE 8080
+
+# install maven
+RUN apt-get update && apt-get install -y maven
+
+# Copy source to the container
+COPY . $VERTICLE_HOME
+WORKDIR $VERTICLE_HOME
+RUN mvn package
+
+
+# Launch the verticle
+ENTRYPOINT ["sh", "-c"]
+CMD ["exec vertx run $VERTICLE_NAME -cp $VERTICLE_HOME/*"]
+```
