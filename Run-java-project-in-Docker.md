@@ -50,9 +50,8 @@ CMD ["/usr/lib/jvm/java-8-openjdk-amd64/bin/java", "-jar", "target/sparkexample-
 - 安装Maven：   Docker本身是基于Linux内核的，所以在内核上运行apt-get命令来安装Maven。
 - 创建工作目录： 创建一个工作目录叫``/code``，并把本地的pom.xml拷贝到容器的/code/pom.xml。本地的pom.xml在哪里？就在Java Project的根目录下，根目录下除了有pom.xml，还有Dockerfile。同时把本地的源代码src目录，拷贝到容器的/code/src。 
 
-**提示**
-
-以上三步，相当于传统方式的RD预先通知OP安装环境，包括JDK8、Maven，然后上传代码。
+    **提醒**
+>以上三步，相当于传统方式的RD预先通知OP安装环境，包括JDK8、Maven，然后上传代码。
 
 - 编译打包：代码“上传”完后，就是运行``mvn pacakge``来编译打包。
 - 开通网络端口：  程序里面需要启动一个端口是4567。类似传统方式下部署的时候，需要跟OP说防火墙开通4567口子。当然最终对外的时候，OP可以用其他端口映射过来。
