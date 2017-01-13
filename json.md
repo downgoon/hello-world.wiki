@@ -224,3 +224,9 @@ VO vo = JSON.parseObject("...", VO.class, Feature.DisableCircularReferenceDetect
 ```
 
 >这里有jackson作者cowtowncoder等人对fastjson的性能评价： https://groups.google.com/forum/#!topic/java-serialization-benchmarking/8eS1KOquAhw
+
+
+# 结论
+
+- 两个关注的json： 关注阿里的 fastjson 和 spring默认的jackson （功能丰富） 即可。
+- 两个落后的json： gson 和 json-lib 都很落后了。
