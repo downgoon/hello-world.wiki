@@ -187,6 +187,116 @@ $ git checkout spring-rest-template
 $ git checkout spring-rest-template-c2-json2obj
 ```
 
+## 实验-3： 一个marshape rest 客户端
+
+marshape 是一家做 API Gateway 的公司。它有客户端``Unirest``。
+
+进入代码：
+
+```
+$ git checkout spring-rest-template
+$ git checkout spring-rest-template-c3-marsharp
+```
+
+pom依赖：
+
+```
+<dependency>
+      <groupId>com.mashape.unirest</groupId>
+      <artifactId>unirest-java</artifactId>
+      <version>1.4.9</version>
+</dependency>
+
+
+  <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-core</artifactId>
+</dependency>
+<dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+</dependency>
+```
+
+并且 ``unirest-java`` 的HTTP实现都依赖 Apache HttpClient 。
+
+样例代码：
+
+```
+import java.io.IOException;
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+import com.fasterxml.jackson.core.JsonProcessingException;
+import com.mashape.unirest.http.HttpResponse;
+import com.mashape.unirest.http.JsonNode;
+import com.mashape.unirest.http.ObjectMapper;
+import com.mashape.unirest.http.Unirest;
+
+public class MarsharpClientExample {
+
+	public static void main(String[] args) throws Exception {
+
+		String api = "http://example.com/ping.json";
+		HttpResponse<JsonNode> response = Unirest.get(api).queryString("r", "123456").asJson();
+
+		int status = response.getStatus();
+		System.out.println("http status: " + status);
+
+		JsonNode node = response.getBody();
+
+		if (node.isArray()) {
+			JSONArray jsonArray = node.getArray();
+			System.out.println(jsonArray);
+
+		} else {
+			JSONObject jsonObject = node.getObject();
+			String message = (String) jsonObject.get("message");
+			System.out.println(message);
+		}
+
+		/*
+		 * Serialization
+		 * */
+		Unirest.setObjectMapper(new ObjectMapper() {
+			
+			private com.fasterxml.jackson.databind.ObjectMapper jacksonObjectMapper
+            = new com.fasterxml.jackson.databind.ObjectMapper();
+			
+			public <T> T readValue(String value, Class<T> valueType) {
+		        try {
+		            return jacksonObjectMapper.readValue(value, valueType);
+		        } catch (IOException e) {
+		            throw new RuntimeException(e);
+		        }
+		    }
+
+		    public String writeValue(Object value) {
+		        try {
+		            return jacksonObjectMapper.writeValueAsString(value);
+		        } catch (JsonProcessingException e) {
+		            throw new RuntimeException(e);
+		        }
+		    }
+		    
+		});
+		
+		
+		// as object
+		HttpResponse<RestJson> resp2 = Unirest.get(api)
+				.queryString("r", "123456")
+				.asObject(RestJson.class);
+		
+		System.out.println(resp2.getBody().getMessage());
+		
+
+	}
+
+}
+
+```
+
 # 参考资料 
 
 - [The Guide to RestTemplate](http://www.baeldung.com/rest-template)
