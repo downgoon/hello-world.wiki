@@ -130,6 +130,15 @@ $ openssl x509 -inform der -in passport.cer -out passport.pem
 ![DER格式与PEM格式的证书.png](http://upload-images.jianshu.io/upload_images/2915464-d4059ccfb70bc864.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
+**备忘**
+>密钥管理更加推荐openssl： keytool没有提供从keystore文件导出私钥的工具，需要编程实现此功能。openssl的pem私钥，可以用pkcs8加密。
+>```
+$ openssl pkcs8 -in private.key -nocrypt -topk8 -out private.p8  
+$ openssl pkcs8 -in private.p8 -nocrypt
+```
+>从keystore文件导出的证书、密钥都是DER格式，可以使用openssl工具转换成PEM格式。
+>openssl使用的默认数据格式是PEM格式，也支持DER格式，可以进行互相转换。
+
 ## 参考资料
 
 - [keytool exporting](http://www.herongyang.com/Cryptography/Certificate-Format-keytool-Export-in-DER-and-PEM.html)
