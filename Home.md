@@ -8,6 +8,11 @@
 - [借助免费CA的证书配置HTTPS实战](https://github.com/downgoon/hello-world/wiki/letsencrypt-https)
 - [密钥管理工具：keytool和openssl](https://github.com/downgoon/hello-world/wiki/keytoos-and-openssl)
 
+
+## Kafka
+
+- [Kafka 各版本简介（kafka-versions-and-features）](https://github.com/downgoon/hello-world/wiki/kafka-versions-and-features)
+
 ## 友情链接
 
 - [tutorials](https://github.com/downgoon/hello-world/wiki/tutorials-site)
