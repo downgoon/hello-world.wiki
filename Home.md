@@ -13,6 +13,10 @@
 
 - [Kafka 各版本简介（kafka-versions-and-features）](https://github.com/downgoon/hello-world/wiki/kafka-versions-and-features)
 
+## MySQL
+
+- [mysql install](https://github.com/downgoon/hello-world/blob/mysql/mysql-install.md)
+
 ## 友情链接
 
 - [tutorials](https://github.com/downgoon/hello-world/wiki/tutorials-site)
