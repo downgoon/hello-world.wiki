@@ -17,6 +17,10 @@
 
 - [mysql install](https://github.com/downgoon/hello-world/blob/mysql/mysql-install.md)
 
+## NoSQL
+
+- [DB-Engines 关于各种数据库的排名：ES > Solr; Redis > Memcached](http://db-engines.com/en/ranking)
+
 ## 友情链接
 
 - [tutorials](https://github.com/downgoon/hello-world/wiki/tutorials-site)
