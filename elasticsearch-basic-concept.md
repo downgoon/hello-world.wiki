@@ -40,7 +40,7 @@ ES 把最终以来的文件系统抽象为了Gateway，使得索引文件既可�
 
 ![ES Gateway.png](http://upload-images.jianshu.io/upload_images/2915464-2fa18c4882fb1c44.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-### 第三方管理插件
+### 第三方管理插件 elasticsearch_head
 
 
 ![ES集群管理插件.png](http://upload-images.jianshu.io/upload_images/2915464-3abee16362f7561d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
