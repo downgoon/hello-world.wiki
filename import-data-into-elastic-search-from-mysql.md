@@ -34,3 +34,17 @@ echo '
     org.xbib.tools.JDBCImporter
 
 ```
+
+## 查询测试
+
+- 查询昵称为 ``xujingyan1`` 的用户 
+
+```
+http://10.213.42.230:10092/passport/user/_search?q=nick:xujingyan1
+```
+
+- 查询邮件后缀为 ``qq.com`` 的用户
+
+```
+http://10.213.42.230:10092/passport/user/_search?q=email:qq.com
+```
