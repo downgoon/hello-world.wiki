@@ -10,6 +10,12 @@ http://10.213.44.188:10092/passport/user/_search?q=email:qq.com
 
 http://10.213.44.189:10092/passport/user/_search?q=email:qq.com
 
+- 多字段查询
+
+```
+http://10.213.44.189:10092/passport/user/_search?q=nick:zhangcong143&email:zhangcong1231@qq.com
+```
+
 # API体系
 
 ## sit 环境
