@@ -190,4 +190,7 @@ groupid与consumerid的关系是多对1的关系。
 
 ![metrics.png](http://upload-images.jianshu.io/upload_images/2915464-4aa925c4282fa186.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
+# 参考资料
 
+- [kafka-sample-programs](https://github.com/mapr-demos/kafka-sample-programs)
+- [getting-started-sample-programs-apache-kafka-09](https://www.mapr.com/blog/getting-started-sample-programs-apache-kafka-09)
