@@ -32,6 +32,7 @@
 - [elasticsearch-basic-concept](https://github.com/downgoon/hello-world/wiki/elasticsearch-basic-concept)
 - [mysql全量/增量导入ES （mysql-indexing-using-elasticsearch-jdbc）](https://github.com/downgoon/hello-world/wiki/mysql-indexing-using-elasticsearch-jdbc)
 - [mysql indexing demo](https://github.com/downgoon/hello-world/wiki/mysql-indexing-demo)
+- [elasticsearch restapi 跨域访问（elasticsearch-restapi-cross-domain）](https://github.com/downgoon/hello-world/wiki/elasticsearch-restapi-cross-domain)
 
 ## 友情链接
 
