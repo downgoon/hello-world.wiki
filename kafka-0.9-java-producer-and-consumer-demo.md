@@ -3,6 +3,14 @@
 - kafka_2.11-0.9.0.1.tgz
 - zookeeper-3.4.6.tar.gz
 
+样例代码：
+
+``` bash
+git clone https://github.com/downgoon/hello-world
+git checkout kafka9
+git checkout kafka-c1-message
+```
+
 # kafka 0.9 java producer and consumer demo
 
 ## 客户端
