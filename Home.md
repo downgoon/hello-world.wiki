@@ -13,6 +13,7 @@
 
 - [Kafka 各版本简介（kafka-versions-and-features）](https://github.com/downgoon/hello-world/wiki/kafka-versions-and-features)
 - [Kafka 集群及其可视化 / zookeeper-and-kafka-cluster](https://github.com/downgoon/hello-world/wiki/zookeeper-and-kafka-cluster)
+- [Kafka 消息收发样例(kafka-0.9-java-producer-and-consumer-demo)](https://github.com/downgoon/hello-world/wiki/kafka-0.9-java-producer-and-consumer-demo)
 
 ## ZooKeeper
 
