@@ -36,8 +36,8 @@
 
 ### 翻墙
 
-- [PAC文件简介](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro) 
-- [如何写PAC文件并调试](https://github.com/downgoon/hello-world/wiki/how-to-write-and-test-proxy-pac-file)
+- [PAC文件简介(proxy-pac-intro)](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro) 
+- [如何写PAC文件并调试(how-to-write-and-test-proxy-pac-file)](https://github.com/downgoon/hello-world/wiki/how-to-write-and-test-proxy-pac-file)
 
 
 
