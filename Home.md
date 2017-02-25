@@ -34,6 +34,14 @@
 - [mysql indexing demo](https://github.com/downgoon/hello-world/wiki/mysql-indexing-demo)
 - [elasticsearch restapi 跨域访问（elasticsearch-restapi-cross-domain）](https://github.com/downgoon/hello-world/wiki/elasticsearch-restapi-cross-domain)
 
+### 翻墙
+
+- [PAC文件简介](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro) 
+- [如何写PAC文件并调试](https://github.com/downgoon/hello-world/wiki/how-to-write-and-test-proxy-pac-file)
+
+
+
+
 ## 友情链接
 
 - [tutorials](https://github.com/downgoon/hello-world/wiki/tutorials-site)
