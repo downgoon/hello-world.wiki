@@ -61,7 +61,8 @@ function FindProxyForURL(url, host) {
 				,"facebook.com"
 	];
 
-	///////////////////////////////////////////////////////////////
+
+    ///////////////////////////////////////////////////////////////
 	//// Section 2: Gateway Routing Logic
 	///////////////////////////////////////////////////////////////
 
@@ -75,7 +76,7 @@ function FindProxyForURL(url, host) {
 	var isHome = isInNet(myIpAddress(), "192.168.1.0", "255.255.255.0" );
 
 	if (isHome) { // in home
-			return isInSet(host, OVERSEA_HOSTS) ? OVERSEA_GATEWAY : "DIRECT";
+    return isInSet(host, OVERSEA_HOSTS) ? OVERSEA_GATEWAY : "DIRECT";
 	}
 
 	// in company
@@ -91,19 +92,53 @@ function FindProxyForURL(url, host) {
 
 }
 
+
+
+///////////////////////////////////////////////////////////////
+//// Section 3: User Defined Function
+///////////////////////////////////////////////////////////////
+
 /*
-User Defined Function
+Hash Search
 @param host: the host of url
 @param set: domain string array, such as ["example.com", "helloworld.org"]
 */
 function isInSet(host, set) {
+  return isInSetHash(host, set); // isInSetLoop(host, set)
+}
+
+function isInSetHash(host, set) {
+  var domain = getDomain(host);
+  return set.indexOf(domain) != -1;
+}
+
+
+/*
+return 'example.com' if given host assigned to 'sub.example.com'
+*/
+function getDomain(host) {
+  var blocks = host.split(".");
+  if (blocks.length < 3) {
+    return host;
+  } else {
+      return blocks[blocks.length - 2] + "." + blocks[blocks.length - 1];
+  }
+}
+
+/*
+another implementation: sequential search
+@Depraved
+*/
+function isInSetLoop(host, set) {
 	for(i = 0; i < set.length; i++){
-		if( dnsDomainIs(host, set[i] ) ) {
+    if( dnsDomainIs(host, set[i] ) ) {
 			return true;
 		}
 	}
 	return false;
 }
+
+
 
 ```
 
@@ -186,7 +221,8 @@ pactest.py 代码如下：
 ``` python
 
 import sys, getopt, pacparser, urllib
-opts, args = getopt.getopt(sys.argv[1:], "hp:u:i")
+opts, args = getopt.getopt(sys.argv[1:], "hp:u:i:")
+# opts, args = getopt.getopt(sys.argv[1:], "hp:u:i")
 
 proxy=""
 url=""
@@ -198,11 +234,16 @@ for op, value in opts:
   elif op == "-u":
     url = value
   elif op == "-i":
-      myip = value
+    myip = value
 
 # if (proxy == "" or url == ""):
 #    print "python pactest.py <-p pac_file> <-u url> [-i myip]"
 
+print "---"
+print "pac file: " + proxy
+print "url: " + url
+print "myip: " + myip
+print "---"
 
 pacparser.init()
 pacparser.parse_pac(proxy)
@@ -216,12 +257,9 @@ host, s2=  urllib.splithost(s1)
 host, port = urllib.splitport(host)
 
 # call find_proxy and return gateway
-print pacparser.find_proxy(url, host)
-
+print "Routing: " + pacparser.find_proxy(url, host)
 
 ```
 
 **提醒**
 ``proxy.pac`` 与 ``pactest.py`` 两个重要文件。
-
-
