@@ -1,0 +1,30 @@
+
+
+``` bash
+[root@CDCS-213044189 query]# cat passport_user_request.sh
+curl -i -XPOST http://10.213.44.189:10092/passport/user/_search -d '
+{
+  "query": {
+    "bool": {
+       "must": [
+                 { "wildcard": { "nick": "*zhang*" } },
+                 { "match_phrase": { "email": "zhangcong1231@qq.com" } }
+              ],
+
+       "should": [
+                 { "term": { "status": 1  } },
+                 { "term": { "status": 0  } }
+              ],
+       "minimum_should_match": 1
+
+        }
+  },
+
+  "sort":[
+      {"createtime":"desc"}
+  ],
+
+ "size": 5,
+ "from": 0
+}'
+```
