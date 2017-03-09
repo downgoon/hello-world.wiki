@@ -41,7 +41,9 @@
 - [如何写PAC文件并调试(how-to-write-and-test-proxy-pac-file)](https://github.com/downgoon/hello-world/wiki/how-to-write-and-test-proxy-pac-file)
 
 
+### Tips
 
+- [apache ab Quick Install](https://github.com/downgoon/hello-world/wiki/http-benchmark)
 
 ## 友情链接
 
