@@ -61,6 +61,17 @@ brew install libxml2 libxslt
 brew link libxml2 libxslt --force
 ```
 
+其他平台安装，请参考官方资料：
+https://osquery.io/downloads/
+
+比如 centos 6 下 rpm 下载安装：
+
+```
+$ wget https://osquery-packages.s3.amazonaws.com/centos6/osquery-2.3.2-1.el6.x86_64.rpm
+$ rpm -ivh osquery-2.3.2-1.el6.x86_64.rpm
+$ osqueryi
+```
+
 ### 查看体验
 
 - system_info: 机器情况
@@ -321,4 +332,6 @@ https://osquery.readthedocs.io/en/stable/
 - osquery tables 列表
 https://osquery.io/docs/tables/
 
+- osquery 各平台安装方式
+https://osquery.io/downloads/
 
