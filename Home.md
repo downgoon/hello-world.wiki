@@ -62,7 +62,8 @@
 ## OP
 
 ### 系统监控
- - [osquery-and-glances](https://github.com/downgoon/hello-world/wiki/osquery-and-glances)
+- [osquery-and-glances](https://github.com/downgoon/hello-world/wiki/osquery-and-glances)
+- [netdata-performance-and-health-monitoring](https://github.com/downgoon/hello-world/wiki/netdata-performance-and-health-monitoring)
 
 ### 翻墙
  - [PAC文件简介(proxy-pac-intro)](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro) 
