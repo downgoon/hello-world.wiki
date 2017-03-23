@@ -38,6 +38,7 @@
 
 ### Http File Upload
 
+- [文件上传 nginx upload module](https://github.com/downgoon/hello-world/wiki/Nginx-upload-in-multipart-encoding)
 - [目录浏览 nginx directory index/fancyindex](https://github.com/downgoon/hello-world/wiki/Nginx-Diretory-Index)
 
 
