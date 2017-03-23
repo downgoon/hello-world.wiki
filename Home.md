@@ -38,7 +38,7 @@
 
 ### Http File Upload
 
-- [目录浏览 nginx directory index](https://github.com/downgoon/hello-world/wiki/Nginx-Diretory-Index)
+- [目录浏览 nginx directory index/fancyindex](https://github.com/downgoon/hello-world/wiki/Nginx-Diretory-Index)
 
 
 
