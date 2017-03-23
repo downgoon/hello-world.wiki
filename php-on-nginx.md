@@ -161,6 +161,12 @@ nobody    6186  0.0  0.1 137788  5536 ?        S    16:26   0:00 php-fpm: pool w
 - 主配置： ``/etc/nginx/nginx.conf``
 - 从配置：``/etc/nginx/conf.d/default.conf``
 
+
+>如果源码编译nginx，执行：
+>1. 安装依赖：``yum -y install pcre-devel openssl openssl-devel``
+>2. 编译源码：``./configure && make && make install``
+
+
 编辑从配置文件，解除跟 php 相关的配置的注释：
 
 ```
