@@ -36,7 +36,7 @@
 
 ## 图文
 
-- [图片上传分发](https://github.com/downgoon/hello-world/wiki/file-upload-and-sync)
+- [图片上传分发 boxeden](https://github.com/downgoon/hello-world/wiki/file-upload-and-sync)
 
 ## 友情链接
 
