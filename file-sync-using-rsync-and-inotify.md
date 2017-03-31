@@ -80,6 +80,9 @@ rsyncd 服务端启动后，客户端既可以向服务端Push文件，又可以
 $ apt-get install lsyncd
 ```
 
+**注意**
+>Lsyncd 2.2.1 requires rsync >= 3.1 on all source and target machines.
+
 ### 配置 ``lsyncd``
 
 编辑配置文件 /etc/lsyncd.conf 
