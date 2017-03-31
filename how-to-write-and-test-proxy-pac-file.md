@@ -263,3 +263,12 @@ print "Routing: " + pacparser.find_proxy(url, host)
 
 **提醒**
 ``proxy.pac`` 与 ``pactest.py`` 两个重要文件。
+
+----
+
+# 附录：
+
+访问google需注意，google会重定向到国家后缀域名。
+比如 ``google.co.th``, ``google.co.xx``，这样 pac 文件如果以域名判断，google.com 就不会走代理。
+但是 google 提供了人为指定不要走国别域名的方式： [https://google.com/ncr](https://google.com/ncr)
+其中： ``ncr = no country router``
