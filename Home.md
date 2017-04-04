@@ -64,6 +64,10 @@
 - [osquery-and-glances](https://github.com/downgoon/hello-world/wiki/osquery-and-glances)
 - [netdata-performance-and-health-monitoring](https://github.com/downgoon/hello-world/wiki/netdata-performance-and-health-monitoring)
 
+### 安装包制作
+
+- [ubuntu apt-get 源制作](https://github.com/downgoon/hello-world/wiki/apt-get-package-making)
+
 ### 翻墙
  - [PAC文件简介(proxy-pac-intro)](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro) 
  - [如何写PAC文件并调试(how-to-write-and-test-proxy-pac-file)](https://github.com/downgoon/hello-world/wiki/how-to-write-and-test-proxy-pac-file)
