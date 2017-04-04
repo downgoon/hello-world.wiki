@@ -67,6 +67,7 @@
 ### 安装包制作
 
 - [centos, mac, ubuntu 安装包概述](https://github.com/downgoon/hello-world/wiki/packages-of-mac-centos-ubuntu)
+- [centos yum 源制作](https://github.com/downgoon/hello-world/wiki/yum-package-source-making)
 - [ubuntu apt-get 源制作](https://github.com/downgoon/hello-world/wiki/apt-get-package-making)
 
 ### 翻墙
