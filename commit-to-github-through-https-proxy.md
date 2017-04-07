@@ -54,6 +54,8 @@ git clone git@github.com:username/projectname.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
 ```
 
+>修改点: ``githubuser:githubpwd@github.com``， 当然如果你愿意每次输入密码，只需 ``githubuser@github.com``。
+
 - 提交代码
 
 ```
