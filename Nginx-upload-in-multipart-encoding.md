@@ -38,6 +38,24 @@ $ wget https://github.com/masterzen/nginx-upload-progress-module/archive/v0.9.2.
 
 >**注意版本**：Nginx版本不宜过高，本文选择``nginx-1.0.15.tar.gz``。笔者发现： ``nginx_upload_module-2.2.0.tar.gz`` 与 ``nginx-1.11.10.tar.gz`` 两版本不兼容，编译报错``nginx_upload_module-2.2.0/ngx_http_upload_module.c:14:10: fatal error: 'md5.h' file not found``。
 
+>在Mac下，编译依然有错误。官方 [ISSUES#61](https://github.com/vkholodkov/nginx-upload-module/issues/61)  问题尚未解决。临时方案是：
+>
+```
+I am seconding @jslhcl report that branch 2.2 fails to compile on nginx 1.11.4
+
+I worked around the problem by adding
+
+#define NGX_HAVE_OPENSSL_MD5_H 1
+#define NGX_OPENSSL_MD5 1
+#define NGX_HAVE_OPENSSL_SHA1_H 1
+
+on line 11 of ngx_http_upload_module.c
+
+This is only a HACK FIX that will only work if you know you have openssl libraries installed. If you do not have openssl installed this will make your build even less correct.
+
+Long-term solution would be nice.
+```
+
 
 ## 模块编译 
 
