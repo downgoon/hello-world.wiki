@@ -54,6 +54,13 @@ on line 11 of ngx_http_upload_module.c
 This is only a HACK FIX that will only work if you know you have openssl libraries installed. If you do not have openssl installed this will make your build even less correct.
 
 Long-term solution would be nice.
+
+sed -i '' '11i\
+#define NGX_HAVE_OPENSSL_MD5_H 1\
+#define NGX_OPENSSL_MD5 1\
+#define NGX_HAVE_OPENSSL_SHA1_H 1\
+' ./build/nginx_upload_module-2.2.0/ngx_http_upload_module.c
+
 ```
 
 
