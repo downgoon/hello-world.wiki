@@ -54,6 +54,7 @@
 ## QA
 
 - [apache ab Quick Install](https://github.com/downgoon/hello-world/wiki/http-benchmark)
+- [http load](https://github.com/downgoon/hello-world/wiki/http-load)
 
 ## OP
 
