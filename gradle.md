@@ -115,7 +115,9 @@ I am last.
 I am the the last
 ```
 
+## install gradle plugin in Eclipse
 
+[How to install gradle plugin in Eclipse](https://github.com/downgoon/hello-world/wiki/install-gradle-plugin-in-eclipse)
 
 # 参考资料
 
