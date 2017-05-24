@@ -4,6 +4,7 @@
 
 - [What are the known ways to store a tree structure in a relational DB? ](https://stackoverflow.com/questions/3362669/what-are-the-known-ways-to-store-a-tree-structure-in-a-relational-db)
 - [Storing Hierarchical Data in a Database, Part 2](https://www.sitepoint.com/hierarchical-data-database-2/)
+- [5 Graph Databases to Consider](http://readwrite.com/2011/04/20/5-graph-databases-to-consider/)
 - [关系型数据库树形结构的设计](http://www.tuicool.com/articles/qiMbQfn)
 - [java、js中实现无限层级的树形结构（类似递归）](http://blog.csdn.net/jimmy609/article/details/12204701)
 - [关系型数据库树形结构的设计](https://segmentfault.com/a/1190000004443840)
