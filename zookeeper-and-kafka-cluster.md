@@ -148,9 +148,9 @@ zkServer=localhost:10081 # zk 集群的地址
 浏览器访问： http://10.213.42.230:10090
 
 | 账号 | 密码 | 权限 |
-| --- | --- |
-| admin|manager|管理员|
-|appconfig|appconfig|只读权限|
+| --- | --- | ----| 
+| admin | manager| 管理员|
+| appconfig | appconfig | 只读权限 |
 
 管理员账号密码，可在 config.cfg中修改。 
 
