@@ -38,6 +38,10 @@
 
 - [图片上传分发 boxeden](https://github.com/downgoon/hello-world/wiki/file-upload-and-sync)
 
+## 交互
+
+- [命令行](cli.md)
+
 ## 友情链接
 
 - [tutorials](https://github.com/downgoon/hello-world/wiki/tutorials-site)
@@ -76,7 +80,7 @@
 - [ubuntu apt-get 源制作](https://github.com/downgoon/hello-world/wiki/apt-get-package-making)
 
 ### 翻墙
- - [PAC文件简介(proxy-pac-intro)](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro) 
+ - [PAC文件简介(proxy-pac-intro)](https://github.com/downgoon/hello-world/wiki/proxy-pac-intro)
  - [如何写PAC文件并调试(how-to-write-and-test-proxy-pac-file)](https://github.com/downgoon/hello-world/wiki/how-to-write-and-test-proxy-pac-file)
 
 ### HTTPS 与 安全
