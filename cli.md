@@ -1,4 +1,4 @@
-# cli 
+# cli
 
 ## 目标样例
 
@@ -169,6 +169,16 @@ public class AntCli {
 
 }
 
+```
+
+依赖的``jar``是：
+
+``` xml
+<dependency>
+			<groupId>commons-cli</groupId>
+			<artifactId>commons-cli</artifactId>
+			<version>1.2</version>
+</dependency>
 ```
 
 ## 参考资料
