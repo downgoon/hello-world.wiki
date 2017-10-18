@@ -34,6 +34,11 @@
 
 - [ZooKeeper 集群及其可视化](https://github.com/downgoon/hello-world/wiki/zookeeper-and-kafka-cluster)
 
+### API Gateway
+
+- [api gateway](https://github.com/downgoon/hello-world/wiki/api-gateway)
+
+
 ## 图文
 
 - [图片上传分发 boxeden](https://github.com/downgoon/hello-world/wiki/file-upload-and-sync)
