@@ -106,3 +106,12 @@
 ## Github Collections
 
 - [devops-tools](https://github.com/collections/devops-tools)
+
+- [Java流行的开源](https://github.com/topics/java)
+- [技术面试题库](https://github.com/kdn251/interviews)
+- [从设计模式到微服务](http://java-design-patterns.com/patterns/)
+- [API Gateway 架构](http://microservices.io/patterns/apigateway.html)
+- [微服务模式](http://microservices.io/patterns/cn/index.html)
+- [SpringBoot实现API Gateway](https://github.com/cer/event-sourcing-examples/tree/master/java-spring/api-gateway-service)
+- [编辑器](https://github.com/collections/text-editors)
+- [更有效的开源](https://github.com/collections/tools-for-open-source)
