@@ -90,3 +90,23 @@ Reading messages... (press Ctrl-C to quit)
 127.0.0.1:6379> PUBSUB CHANNELS
 1) "newuser"
 ```
+
+----
+
+## 订阅多个
+
+消息分三个历史阶段：
+1. Direct:    Pub -> Sub
+2. Topic：   Pub -> Topic -> Sub
+3. Routing： Pub -> Exchange <-Routing-> Queue -> Sub
+
+``Redis``实现时，支持模式2和变种3，它术语上叫``Channel``和``Pattern``。其中``Channel``就是一个字符串，而``Pattern``可以支持通配符。
+
+Redis有六个命令：
+
+1. Subscribe channel [channel …]     订阅通道
+2. Unsubscribe channel [channel …]   取消订阅通道
+3. Psubscribe pattern [pattern …]     模式订阅
+4. Punsubscribe pattern [pattern …]	  模式取消订阅
+5. Publish channel message 		  向通道发送消息，每次只能Pub到一个Channel，但一个Channel可以被多个订阅。
+6. Pubsub subcommand [argument [argument …]]  Pub/Sub管理功能
