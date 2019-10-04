@@ -73,6 +73,7 @@
 
 ### 命令大全
 - [man.linuxde.net](http://man.linuxde.net/)
+- [Mac系统下常用命令](https://github.com/downgoon/hello-world/wiki/Mac-Commands)
 
 ### 系统监控
 - [osquery-and-glances](https://github.com/downgoon/hello-world/wiki/osquery-and-glances)
